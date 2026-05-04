@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Big Boss | Unleash Your Power</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0e17;
+        }
+
+        /* Smooth scroll fade-in utility classes */
+        .fade-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+
+        .fade-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="text-slate-300 antialiased selection:bg-[#d4af37] selection:text-black">
+
+    <div class="bg-[#d4af37] text-black text-center py-2 text-xs md:text-sm font-semibold tracking-wide shadow-sm">
+        ⚡ Daily Deals Await! Get 15% Off with UPI Payments.
+    </div>
+
+    <header class="bg-[#0f172a]/95 backdrop-blur-md border-b border-gray-800/60 sticky top-0 z-50 shadow-md transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <a href="#" class="text-2xl font-extrabold tracking-widest text-white group">
+                        BIG <span class="text-[#d4af37] group-hover:text-yellow-500 transition-colors">BOSS</span>
+                    </a>
+                </div>
+
+                <nav class="hidden md:flex space-x-8 font-medium text-sm tracking-wide text-gray-400">
+                    <a href="#" class="hover:text-[#d4af37] transition-colors duration-200">Home</a>
+                    <a href="#" class="hover:text-[#d4af37] transition-colors duration-200">Top Wear</a>
+                    <a href="#" class="hover:text-[#d4af37] transition-colors duration-200">Bottom Wear</a>
+                    <a href="#" class="hover:text-[#d4af37] transition-colors duration-200">Combo Sets</a>
+                    <a href="#" class="hover:text-[#d4af37] transition-colors duration-200">Traditional</a>
+                </nav>
+
+                <div class="flex items-center space-x-5 text-gray-400">
+                    <button class="hover:text-[#d4af37] transition-colors duration-200">
+                        <i class="fas fa-search text-lg"></i>
+                    </button>
+                    <button class="hover:text-[#d4af37] transition-colors duration-200">
+                        <i class="fas fa-heart text-lg"></i>
+                    </button>
+                    <button class="hover:text-[#d4af37] transition-colors duration-200 relative">
+                        <i class="fas fa-shopping-bag text-lg"></i>
+                        <span class="absolute -top-1.5 -right-2 bg-[#d4af37] text-black text-xs font-bold rounded-full h-4 w-4 flex items-center justify-center animate-pulse">0</span>
+                    </button>
+                    <a href="#" class="hidden sm:block text-xs font-semibold border border-gray-600 px-4 py-1.5 rounded-lg hover:bg-[#d4af37] hover:border-[#d4af37] hover:text-black transition-all duration-300">
+                        Login
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="relative bg-gradient-to-r from-gray-900 via-slate-900 to-[#0f172a] py-28 md:py-36 overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(#d4af37_1px,transparent_1px)] [background-size:16px_16px] opacity-5"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 fade-scroll visible">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-white tracking-tight leading-tight mb-6">
+                Step In, <span class="text-[#d4af37]">Define Your Power</span>
+            </h1>
+            <p class="mt-4 max-w-2xl mx-auto text-lg md:text-xl text-gray-400 font-light">
+                Upgrade your style game with our 2026 Collection — where every piece promises to elevate your look to new heights.
+            </p>
+            <div class="mt-8 flex justify-center gap-4">
+                <a href="#" class="inline-block bg-[#d4af37] text-black font-semibold px-8 py-4 rounded-xl shadow-lg shadow-[#d4af37]/20 hover:bg-yellow-500 hover:shadow-[#d4af37]/30 transition-all duration-300 transform hover:-translate-y-1">
+                    Shop Now
+                </a>
+                <a href="#" class="inline-block border border-gray-700 text-gray-300 font-semibold px-8 py-4 rounded-xl hover:bg-white/10 hover:text-white transition-all duration-300">
+                    Explore
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 fade-scroll">
+        <h2 class="text-2xl font-bold tracking-tight text-white mb-8">Explore Our Exclusive Collection</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-4 text-center">
+            
+            <a href="#" class="p-6 bg-[#1e293b] rounded-xl hover:bg-[#273447] border border-gray-800/60 transition-all duration-300 transform hover:-translate-y-2 group">
+                <i class="fas fa-tshirt text-3xl text-[#d4af37] mb-3 group-hover:scale-110 transition-transform"></i>
+                <p class="text-xs font-semibold text-gray-300 uppercase tracking-wider">Shirts</p>
+            </a>
+            <a href="#" class="p-6 bg-[#1e293b] rounded-xl hover:bg-[#273447] border border-gray-800/60 transition-all duration-300 transform hover:-translate-y-2 group">
+                <i class="fas fa-vest text-3xl text-[#d4af37] mb-3 group-hover:scale-110 transition-transform"></i>
+                <p class="text-xs font-semibold text-gray-300 uppercase tracking-wider">T-Shirts</p>
+            </a>
+            <a href="#" class="p-6 bg-[#1e293b] rounded-xl hover:bg-[#273447] border border-gray-800/60 transition-all duration-300 transform hover:-translate-y-2 group">
+                <i class="fas fa-wind text-3xl text-[#d4af37] mb-3 group-hover:scale-110 transition-transform"></i>
+                <p class="text-xs font-semibold text-gray-300 uppercase tracking-wider">Hoodies</p>
+            </a>
+            <a href="#" class="p-6 bg-[#1e293b] rounded-xl hover:bg-[#273447] border border-gray-800/60 transition-all duration-300 transform hover:-translate-y-2 group">
+                <i class="fas fa-couch text-3xl text-[#d4af37] mb-3 group-hover:scale-110 transition-transform"></i>
+                <p class="text-xs font-semibold text-gray-300 uppercase tracking-wider">Jackets</p>
+            </a>
+            <a href="#" class="p-6 bg-[#1e293b] rounded-xl hover:bg-[#273447] border border-gray-800/60 transition-all duration-300 transform hover:-translate-y-2 group">
+                <i class="fas fa-user-ninja text-3xl text-[#d4af37] mb-3 group-hover:scale-110 transition-transform"></i>
+                <p class="text-xs font-semibold text-gray-300 uppercase tracking-wider">Kurta's</p>
+            </a>
+            <a href="#" class="p-6 bg-[#1e293b] rounded-xl hover:bg-[#273447] border border-gray-800/60 transition-all duration-300 transform hover:-translate-y-2 group">
+                <i class="fas fa-tags text-3xl text-[#d4af37] mb-3 group-hover:scale-110 transition-transform"></i>
+                <p class="text-xs font-semibold text-gray-300 uppercase tracking-wider">Trousers</p>
+            </a>
+            <a href="#" class="p-6 bg-[#1e293b] rounded-xl hover:bg-[#273447] border border-gray-800/60 transition-all duration-300 transform hover:-translate-y-2 group">
+                <i class="fas fa-briefcase text-3xl text-[#d4af37] mb-3 group-hover:scale-110 transition-transform"></i>
+                <p class="text-xs font-semibold text-gray-300 uppercase tracking-wider">Combos</p>
+            </a>
+            <a href="#" class="p-6 bg-[#1e293b] rounded-xl hover:bg-[#273447] border border-gray-800/60 transition-all duration-300 transform hover:-translate-y-2 group">
+                <i class="fas fa-shoe-prints text-3xl text-[#d4af37] mb-3 group-hover:scale-110 transition-transform"></i>
+                <p class="text-xs font-semibold text-gray-300 uppercase tracking-wider">Footwear</p>
+            </a>
+
+        </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 fade-scroll">
+        <div class="flex justify-between items-center mb-8">
+            <h2 class="text-2xl font-bold text-white tracking-tight">Top Sale in This Week</h2>
+            <a href="#" class="text-sm font-semibold text-[#d4af37] hover:text-white transition-colors duration-200">View All &rarr;</a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="bg-[#1e293b] rounded-2xl overflow-hidden border border-gray-800/60 shadow-lg group relative hover:border-gray-700 transition-all duration-300">
+                <span class="absolute top-4 left-4 bg-red-600 text-white text-xs font-bold px-2.5 py-1 rounded-md z-10">Sale –35%</span>
+                <div class="h-64 bg-[#0f172a] flex items-center justify-center text-gray-700 relative overflow-hidden">
+                    <img src="Nawab Style Embroidered Kurta Pant Combo.jpg" alt="Nawab Style Embroidered Kurta Pant Combo" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-lg font-bold text-white group-hover:text-[#d4af37] transition duration-200">Nawab Style Embroidered Kurta Pant Combo</h3>
+                    <div class="mt-4 flex items-baseline space-x-3">
+                        <span class="text-2xl font-extrabold text-white">₹1,699.00</span>
+                        <span class="text-sm text-gray-500 line-through">₹2,599.00</span>
+                    </div>
+                    <button class="mt-6 w-full bg-[#d4af37] text-black font-semibold py-3 rounded-xl hover:bg-yellow-500 transition duration-200 shadow-md">
+                        Choose Options
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-[#1e293b] rounded-2xl overflow-hidden border border-gray-800/60 shadow-lg group relative hover:border-gray-700 transition-all duration-300">
+                <span class="absolute top-4 left-4 bg-green-600 text-white text-xs font-bold px-2.5 py-1 rounded-md z-10">Trending</span>
+                <div class="h-64 bg-[#0f172a] flex items-center justify-center text-gray-700 relative overflow-hidden">
+                    <i class="fas fa-shopping-bag text-5xl text-gray-600 group-hover:text-[#d4af37] group-hover:scale-110 transition-all duration-300"></i>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-lg font-bold text-white group-hover:text-[#d4af37] transition duration-200">Midnight Sparkle Kurta Set</h3>
+                    <div class="mt-4 flex items-baseline space-x-3">
+                        <span class="text-2xl font-extrabold text-white">₹1,799.00</span>
+                        <span class="text-sm text-gray-500 line-through">₹2,999.00</span>
+                    </div>
+                    <button class="mt-6 w-full bg-[#d4af37] text-black font-semibold py-3 rounded-xl hover:bg-yellow-500 transition duration-200 shadow-md">
+                        Choose Options
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-[#1e293b] rounded-2xl overflow-hidden border border-gray-800/60 shadow-lg group relative hover:border-gray-700 transition-all duration-300">
+                <span class="absolute top-4 left-4 bg-red-600 text-white text-xs font-bold px-2.5 py-1 rounded-md z-10">Sale –40%</span>
+                <div class="h-64 bg-[#0f172a] flex items-center justify-center text-gray-700 relative overflow-hidden">
+                    <i class="fas fa-shopping-bag text-5xl text-gray-600 group-hover:text-[#d4af37] group-hover:scale-110 transition-all duration-300"></i>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-lg font-bold text-white group-hover:text-[#d4af37] transition duration-200">Grand Classic Double Pocket Set</h3>
+                    <div class="mt-4 flex items-baseline space-x-3">
+                        <span class="text-2xl font-extrabold text-white">₹1,499.00</span>
+                        <span class="text-sm text-gray-500 line-through">₹2,499.00</span>
+                    </div>
+                    <button class="mt-6 w-full bg-[#d4af37] text-black font-semibold py-3 rounded-xl hover:bg-yellow-500 transition duration-200 shadow-md">
+                        Choose Options
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-[#1e293b] rounded-2xl overflow-hidden border border-gray-800/60 shadow-lg group relative hover:border-gray-700 transition-all duration-300">
+                <span class="absolute top-4 left-4 bg-yellow-600 text-black text-xs font-bold px-2.5 py-1 rounded-md z-10">Low Stock</span>
+                <div class="h-64 bg-[#0f172a] flex items-center justify-center text-gray-700 relative overflow-hidden">
+                    <i class="fas fa-shopping-bag text-5xl text-gray-600 group-hover:text-[#d4af37] group-hover:scale-110 transition-all duration-300"></i>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-lg font-bold text-white group-hover:text-[#d4af37] transition duration-200">Premium Luxury Kurta Pyjama Set</h3>
+                    <div class="mt-4 flex items-baseline space-x-3">
+                        <span class="text-2xl font-extrabold text-white">₹1,599.00</span>
+                        <span class="text-sm text-gray-500 line-through">₹2,999.00</span>
+                    </div>
+                    <button class="mt-6 w-full bg-[#d4af37] text-black font-semibold py-3 rounded-xl hover:bg-yellow-500 transition duration-200 shadow-md">
+                        Choose Options
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="bg-[#0f172a] border-t border-b border-gray-800/80 py-16 fade-scroll">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8 text-center md:text-left">
+            
+            <div class="flex flex-col items-center md:items-start group">
+                <i class="fas fa-truck text-3xl text-[#d4af37] mb-4 group-hover:scale-110 transition-transform"></i>
+                <h4 class="text-lg font-bold text-white mb-2">Fast Air Delivery</h4>
+                <p class="text-sm text-gray-400">Shipping parcels promptly to every corner of India.</p>
+            </div>
+            
+            <div class="flex flex-col items-center md:items-start group">
+                <i class="fas fa-lock text-3xl text-[#d4af37] mb-4 group-hover:scale-110 transition-transform"></i>
+                <h4 class="text-lg font-bold text-white mb-2">Secure Payments</h4>
+                <p class="text-sm text-gray-400">Shop confidently with reliable and secure methods.</p>
+            </div>
+            
+            <div class="flex flex-col items-center md:items-start group">
+                <i class="fas fa-headset text-3xl text-[#d4af37] mb-4 group-hover:scale-110 transition-transform"></i>
+                <h4 class="text-lg font-bold text-white mb-2">Dedicated Support</h4>
+                <p class="text-sm text-gray-400">Expert assistance available for all your queries.</p>
+            </div>
+            
+            <div class="flex flex-col items-center md:items-start group">
+                <i class="fas fa-check-circle text-3xl text-[#d4af37] mb-4 group-hover:scale-110 transition-transform"></i>
+                <h4 class="text-lg font-bold text-white mb-2">4 Lakh+ Happy Customers</h4>
+                <p class="text-sm text-gray-400">Join our growing family of stylish men across the nation.</p>
+            </div>
+            
+        </div>
+    </div>
+
+    <footer class="bg-black py-16 text-gray-400 text-center md:text-left fade-scroll">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-12">
+            
+            <div>
+                <h5 class="text-xl font-extrabold text-white tracking-widest mb-4">BIG <span class="text-[#d4af37]">BOSS</span></h5>
+                <p class="text-sm leading-relaxed text-gray-500">Step in and define your power with contemporary apparel and exclusive designs.</p>
+            </div>
+            
+            <div>
+                <h6 class="text-sm font-bold text-white tracking-wider mb-4 uppercase">Quick Links</h6>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:text-[#d4af37] transition-colors">Top Wear</a></li>
+                    <li><a href="#" class="hover:text-[#d4af37] transition-colors">Bottom Wear</a></li>
+                    <li><a href="#" class="hover:text-yellow-500 transition-colors">Combo Deals</a></li>
+                    <li><a href="#" class="hover:text-[#d4af37] transition-colors">Traditional Attire</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h6 class="text-sm font-bold text-white tracking-wider mb-4 uppercase">Information</h6>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:text-[#d4af37] transition-colors">About Us</a></li>
+                    <li><a href="#" class="hover:text-[#d4af37] transition-colors">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-[#d4af37] transition-colors">Returns & Exchanges</a></li>
+                    <li><a href="#" class="hover:text-[#d4af37] transition-colors">Contact Support</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h6 class="text-sm font-bold text-white tracking-wider mb-4 uppercase">Newsletter</h6>
+                <p class="text-sm mb-4 text-gray-500">Subscribe to get special offers & exciting updates.</p>
+                <form class="flex flex-col sm:flex-row gap-2">
+                    <input type="email" placeholder="Email address" class="bg-[#1e293b] px-4 py-3 rounded-xl border border-gray-700 text-white focus:outline-none focus:border-[#d4af37] w-full">
+                    <button class="bg-[#d4af37] text-black font-bold px-5 py-3 rounded-xl hover:bg-yellow-500 transition duration-200">Join</button>
+                </form>
+            </div>
+            
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-gray-900 text-center text-xs text-gray-600">
+            &copy; 2026 Big Boss. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        // Unobserve once animation is applied
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.fade-scroll').forEach(element => {
+                observer.observe(element);
+            });
+
+            // Sticky Navbar Shrink effect on Scroll
+            window.addEventListener('scroll', () => {
+                const navbar = document.getElementById('navbar');
+                if (window.scrollY > 50) {
+                    navbar.classList.add('bg-[#0f172a]/90');
+                } else {
+                    navbar.classList.remove('bg-[#0f172a]/90');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
